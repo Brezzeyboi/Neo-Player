@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeoPlayer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/main.css" />
+  <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-black text-white flex items-center justify-center min-h-screen px-4">
+  <div class="flex flex-col md:flex-row items-start w-full max-w-5xl">
+    
+    <div class="player w-full max-w-md text-center flex flex-col items-center">
+      
+      <div class="cover mb-6 w-72 h-72 rounded-xl shadow-lg overflow-hidden flex items-center justify-center bg-gray-800">
+        <img id="cover" src="" alt="Cover Art" class="w-full h-full object-cover rounded-xl hidden" />
+      </div>
+
+      <h2 id="songTitle" class="text-2xl font-extrabold mb-1"></h2>
+      <p id="songArtist" class="text-gray-400 mb-6"></p>
+
+      <div class="relative w-full flex items-center justify-center mb-6">
+        
+        <button id="favHeart" class="absolute left-3 top-0 fav-heart-btn z-10" aria-label="Favorite">
+          <svg id="favHeartSvg" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" class="fav-heart transition-all duration-200">
+            <path id="favHeartPath" d="M12 21s-6.5-5.1-8.5-9.1C2.3 9.1 2.8 6 5 4.5 6.8 3.3 9.1 3.8 10.5 5.1L12 6.6l1.5-1.5C14.9 3.8 17.2 3.3 19 4.5c2.2 1.5 2.7 4.6 1.5 7.4-2 4-8.5 9.1-8.5 9.1z"/>
+          </svg>
+        </button>
+        <button class="absolute right-3 top-0 loop-btn" id="loopBtn" title="Toggle Loop">
+  <svg id="loopIcon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+    <path d="M3 11V9a4 6 0 0 1 4-4h13"/>
+    <path d="m17 2 4 4-4 4m4 1v2a4 4 0 0 1-4 4H3"/>
+    <path d="m7 21-4-4 4-4"/>
+    <circle id="loopDot" cx="12" cy="12" r="2" fill="#00ffff" class="hidden" />
+  </svg>
+</button>
+
+        <div class="flex items-center justify-center gap-4">
+          <button id="prev" class="control-btn" aria-label="Previous">
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M16.5 19V5M7 12l9-7v14l-9-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="playPause" class="control-btn" aria-label="Play/Pause">
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <polygon id="playIcon" points="6,4 20,12 6,20" fill="currentColor"/>
+              <g id="pauseIcon">
+                <rect x="6" y="4" width="4" height="16" rx="2" fill="currentColor"/>
+                <rect x="14" y="4" width="4" height="16" rx="2" fill="currentColor"/>
+              </g>
+            </svg>
+          </button>
+          <button id="next" class="control-btn" aria-label="Next">
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M7.5 5v14M17 12l-9 7V5l9 7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center w-full mb-2 relative">
+        <div class="flex flex-row justify-between items-center w-full absolute -top-6 left-0 px-1 pointer-events-none select-none">
+          <span id="currentTime" class="text-xs text-gray-400 min-w-[2.5em] text-left">0:00</span>
+          <span id="duration" class="text-xs text-gray-400 min-w-[2.5em] text-right">0:00</span>
+        </div>
+        <div class="progress flex-1 h-1 bg-gray-700 rounded-full overflow-hidden relative">
+          <div id="progressBar" class="h-full bg-white w-0 transition-all duration-300 ease-in-out"></div>
+          <input type="range" id="seekbar" min="0" max="100" value="0" step="0.1" class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer" aria-label="Seek"/>
+        </div>
+      </div>
+
+      <audio id="audio" class="hidden"></audio>
+    </div>
+
+    <div id="playlist" class="w-full max-w-md ml-4">
+      <h3 class="text-lg font-bold mb-3 text-white text-right">Playlist</h3>
+      <ul id="playlistList" class="space-y-2"></ul>
+    </div>
+  </div>
+
+  <script src="./scripts/player.js"></script>
+</body>
+</html>
