@@ -1,4 +1,11 @@
 # .gitignore
+assets/songs/
+assets/covers/
+*.mp3
+*.ogg
+*.wav
+*.zip
+*.exe
 node_modules/
 generateSongs.js
 package-lock.json
