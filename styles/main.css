@@ -125,6 +125,24 @@ body {
   list-style: none;
   padding: 0;
   margin: 0;
+  max-height: 400px; /* 🎯 CAP height */
+  overflow-y: auto;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #555 #181818;
+}
+
+/* Chrome/WebKit scrollbar styles */
+#playlistList::-webkit-scrollbar {
+  width: 6px;
+}
+
+#playlistList::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 8px;
+}
+
+#playlistList::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 .playlist-item {
@@ -176,7 +194,7 @@ body {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 500px;
+  max-width: 291px;
 }
 
 #seekbar {
@@ -335,7 +353,6 @@ body {
   justify-content: center;
   transition: transform 0.2s ease, filter 0.2s ease;
 }
-
 .loop-btn svg {
   width: 24px;
   height: 24px;
@@ -357,4 +374,3 @@ body {
 #loopDot {
   transition: opacity 0.3s ease;
 }
-

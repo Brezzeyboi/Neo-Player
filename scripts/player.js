@@ -1,34 +1,15 @@
 // scripts/player.js
-
-// Demo songs data
-const songs = [
-  {
-    title: "Sun Sathiya",
-    artist: "Priya Saraiya, Divya Kumar",
-    cover: "https://iili.io/HDjIDep.png",
-    audio: "https://audio.jukehost.co.uk/m9rKFdjU7Zy3j29TTv96fwSiFCLd4DJt" // Example audio URL
-  },
-  {
-    title: "Sunny",
-    artist: "KODOMOi",
-    cover: "https://cdn.pixabay.com/photo/2018/02/07/15/25/flowers-3134927_1280.jpg",
-    audio: "https://cdn.pixabay.com/audio/2022/03/23/audio_47c1a4b973.mp3"
-  },
-  {
-    title: "Energy",
-    artist: "Elektronomia",
-    cover: "https://cdn.pixabay.com/photo/2017/01/06/19/15/aurora-1957431_1280.jpg",
-    audio: "https://cdn.pixabay.com/audio/2022/03/23/audio_82b16f9409.mp3"
-  }
-];
-
 let current = 0;
 let isPlaying = false;
 let progress = 0;
 let progressInterval = null;
 
 // Track favorite songs by index
-let favorites = [false, false, false];
+let favorites = JSON.parse(localStorage.getItem('neoFavorites')) || Array(songs.length).fill(false);
+if (favorites.length !== songs.length) {
+  favorites = Array(songs.length).fill(false);
+  localStorage.setItem('neoFavorites', JSON.stringify(favorites));
+}
 
 // DOM elements
 const cover = document.getElementById('cover');
@@ -61,6 +42,7 @@ loopBtn.addEventListener('click', () => {
   if (audio) audio.loop = isLooping;
 });
 
+
 // DOM for heart
 const favHeartBtn = document.getElementById('favHeart');
 const favHeartSvg = document.getElementById('favHeartSvg');
@@ -91,6 +73,7 @@ function updateFavHeart() {
 if (favHeartBtn) {
   favHeartBtn.addEventListener('click', () => {
     favorites[current] = !favorites[current];
+    localStorage.setItem('neoFavorites', JSON.stringify(favorites));
     updateFavHeart();
     renderPlaylist();
   });
@@ -131,25 +114,24 @@ function renderSong(idx) {
   cover.onload = () => cover.classList.remove('hidden');
   songTitle.textContent = song.title;
   songArtist.textContent = song.artist;
-  // Set audio source
   audio.src = song.audio;
   audio.currentTime = 0;
-  // Reset UI
+
   if (durationEl) durationEl.textContent = '0:00';
   if (currentTimeEl) currentTimeEl.textContent = '0:00';
   progress = 0;
   progressBar.style.width = '0%';
   renderPlaylist();
 
-  // Always update duration after metadata loads
+  // Handle duration updates
   audio.onloadedmetadata = () => {
     if (durationEl) durationEl.textContent = formatTime(audio.duration);
   };
-  // If metadata is already loaded (from cache), update duration immediately
   if (audio.readyState >= 1 && audio.duration) {
     if (durationEl) durationEl.textContent = formatTime(audio.duration);
   }
 
+  // Start playing if it was playing before
   if (isPlaying) {
     audio.play();
     setPlayState(true);
@@ -158,7 +140,45 @@ function renderSong(idx) {
   }
 
   updateFavHeart();
+
+  // 💡 Set page title dynamically (optional)
+  document.title = `${song.title} – ${song.artist}`;
+
+  // ✅ Media Session API: show song info in system popup
+  if ('mediaSession' in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: song.title,
+      artist: song.artist,
+      album: 'NeoPlayer',
+      artwork: [
+        {
+          src: song.cover,
+          sizes: '300x300',
+          type: 'image/png' // or jpg based on your cover format
+        }
+      ]
+    });
+
+    // Optional: Keyboard/media key support
+    navigator.mediaSession.setActionHandler('play', () => {
+      isPlaying = true;
+      setPlayState(true);
+    });
+    navigator.mediaSession.setActionHandler('pause', () => {
+      isPlaying = false;
+      setPlayState(false);
+    });
+    navigator.mediaSession.setActionHandler('previoustrack', () => {
+      current = (current - 1 + songs.length) % songs.length;
+      renderSong(current);
+    });
+    navigator.mediaSession.setActionHandler('nexttrack', () => {
+      current = (current + 1) % songs.length;
+      renderSong(current);
+    });
+  }
 }
+
 
 // Play/Pause icon toggle
 function setPlayState(playing) {
