@@ -2,259 +2,259 @@ const songs = [
   {
     "title": "2WORLDS",
     "artist": "Madge, VALORANT",
-    "cover": "/assets/covers/2WORLDS.jpeg",
-    "audio": "/assets/songs/2WORLDS.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/2WORLDS.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/2WORLDS.mp3"
   },
   {
     "title": "Aayi Nai",
     "artist": "Sachin-Jigar, Pawan Singh, Simran Choudhary, Divya Kumar, Amitabh Bhattacharya",
-    "cover": "/assets/covers/Aayi Nai.jpeg",
-    "audio": "/assets/songs/Aayi Nai.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Aayi%20Nai.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Aayi%20Nai.mp3"
   },
   {
     "title": "Anxiety",
     "artist": "Doechii",
-    "cover": "/assets/covers/Anxiety.jpeg",
-    "audio": "/assets/songs/Anxiety.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Anxiety.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Anxiety.mp3"
   },
   {
     "title": "Badtameez Dil",
     "artist": "Pritam, Benny Dayal, Shefali Alvares",
-    "cover": "/assets/covers/Badtameez Dil.jpeg",
-    "audio": "/assets/songs/Badtameez Dil.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Badtameez%20Dil.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Badtameez%20Dil.mp3"
   },
   {
     "title": "Bhool Bhulaiyaa 3 - Title Track (feat. Pitbull)",
     "artist": "Pitbull, Diljit Dosanjh, Tanishk Bagchi, Pritam, Neeraj Shridhar, Dhrruv Yogi, Sameer Anjaan",
-    "cover": "/assets/covers/Bhool Bhulaiyaa 3 - Title Track (feat. Pitbull).jpeg",
-    "audio": "/assets/songs/Bhool Bhulaiyaa 3 - Title Track (feat. Pitbull).mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Bhool%20Bhulaiyaa%203%20-%20Title%20Track%20(feat.%20Pitbull).jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Bhool%20Bhulaiyaa%203%20-%20Title%20Track%20(feat.%20Pitbull).mp3"
   },
   {
     "title": "Big Dawgs",
     "artist": "Hanumankind, Kalmi",
-    "cover": "/assets/covers/Big Dawgs.jpeg",
-    "audio": "/assets/songs/Big Dawgs.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Big%20Dawgs.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Big%20Dawgs.mp3"
   },
   {
     "title": "Blinding Lights",
     "artist": "The Weeknd",
-    "cover": "/assets/covers/Blinding Lights.jpeg",
-    "audio": "/assets/songs/Blinding Lights.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Blinding%20Lights.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Blinding%20Lights.mp3"
   },
   {
     "title": "Brown Rang",
     "artist": "Yo Yo Honey Singh",
-    "cover": "/assets/covers/Brown Rang.jpeg",
-    "audio": "/assets/songs/Brown Rang.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Brown%20Rang.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Brown%20Rang.mp3"
   },
   {
     "title": "Bye Bye Bye",
     "artist": "*NSYNC",
-    "cover": "/assets/covers/Bye Bye Bye.jpeg",
-    "audio": "/assets/songs/Bye Bye Bye.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Bye%20Bye%20Bye.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Bye%20Bye%20Bye.mp3"
   },
   {
     "title": "Chaleya",
     "artist": "Anirudh Ravichander, Arijit Singh, Shilpa Rao, Kumaar",
-    "cover": "/assets/covers/Chaleya.jpeg",
-    "audio": "/assets/songs/Chaleya.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Chaleya.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Chaleya.mp3"
   },
   {
     "title": "Chammak Challo",
     "artist": "Vishal-Shekhar, Akon, Hamsika Iyer, Vishal Dadlani, Niranjan Iyengar",
-    "cover": "/assets/covers/Chammak Challo.jpeg",
-    "audio": "/assets/songs/Chammak Challo.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Chammak%20Challo.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Chammak%20Challo.mp3"
   },
   {
     "title": "chess - slowed",
     "artist": "joyful",
-    "cover": "/assets/covers/chess - slowed.jpeg",
-    "audio": "/assets/songs/chess - slowed.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/chess%20-%20slowed.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/chess%20-%20slowed.mp3"
   },
   {
     "title": "Choli Ke Peeche (From \"Crew\")",
     "artist": "Diljit Dosanjh, Alka Yagnik, Ila Arun, IP Singh, Akshay & IP",
-    "cover": "/assets/covers/Choli Ke Peeche (From _Crew_).jpeg",
-    "audio": "/assets/songs/Choli Ke Peeche (From _Crew_).mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Choli%20Ke%20Peeche%20(From%20_Crew_).jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Choli%20Ke%20Peeche%20(From%20_Crew_).mp3"
   },
   {
     "title": "Cold (feat. Future)",
     "artist": "Maroon 5, Future",
-    "cover": "/assets/covers/Cold (feat. Future).jpeg",
-    "audio": "/assets/songs/Cold (feat. Future).mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Cold%20(feat.%20Future).jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Cold%20(feat.%20Future).mp3"
   },
   {
     "title": "Customs",
     "artist": "Connor Price, Harsh Likhari",
-    "cover": "/assets/covers/Customs.jpeg",
-    "audio": "/assets/songs/Customs.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Customs.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Customs.mp3"
   },
   {
     "title": "Desi Kalakaar",
     "artist": "Yo Yo Honey Singh",
-    "cover": "/assets/covers/Desi Kalakaar.jpeg",
-    "audio": "/assets/songs/Desi Kalakaar.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Desi%20Kalakaar.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Desi%20Kalakaar.mp3"
   },
   {
     "title": "Espresso",
     "artist": "Sabrina Carpenter",
-    "cover": "/assets/covers/Espresso.jpeg",
-    "audio": "/assets/songs/Espresso.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Espresso.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Espresso.mp3"
   },
   {
     "title": "Galti Se Mistake (From \"Jagga Jasoos\")",
     "artist": "Pritam, Arijit Singh, Amit Mishra",
-    "cover": "/assets/covers/Galti Se Mistake (From _Jagga Jasoos_).jpeg",
-    "audio": "/assets/songs/Galti Se Mistake (From _Jagga Jasoos_).mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Galti%20Se%20Mistake%20(From%20_Jagga%20Jasoos_).jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Galti%20Se%20Mistake%20(From%20_Jagga%20Jasoos_).mp3"
   },
   {
     "title": "Husn",
     "artist": "Anuv Jain",
-    "cover": "/assets/covers/Husn.jpeg",
-    "audio": "/assets/songs/Husn.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Husn.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Husn.mp3"
   },
   {
     "title": "Illuminati - From \"Aavesham\"",
     "artist": "Sushin Shyam, Dabzee, Vinayak Sasikumar",
-    "cover": "/assets/covers/Illuminati - From _Aavesham_.jpeg",
-    "audio": "/assets/songs/Illuminati - From _Aavesham_.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Illuminati%20-%20From%20_Aavesham_.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Illuminati%20-%20From%20_Aavesham_.mp3"
   },
   {
     "title": "Jalebi Baby",
     "artist": "Tesher",
-    "cover": "/assets/covers/Jalebi Baby.jpeg",
-    "audio": "/assets/songs/Jalebi Baby.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Jalebi%20Baby.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Jalebi%20Baby.mp3"
   },
   {
     "title": "Kabhi Kabhi Aditi",
     "artist": "Rashid Ali",
-    "cover": "/assets/covers/Kabhi Kabhi Aditi.jpeg",
-    "audio": "/assets/songs/Kabhi Kabhi Aditi.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Kabhi%20Kabhi%20Aditi.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Kabhi%20Kabhi%20Aditi.mp3"
   },
   {
     "title": "LIFE",
     "artist": "Techno Gamerz Ujjwal, Sez on the Beat, Panther",
-    "cover": "/assets/covers/LIFE.jpeg",
-    "audio": "/assets/songs/LIFE.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/LIFE.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/LIFE.mp3"
   },
   {
     "title": "Magnetic",
     "artist": "ILLIT",
-    "cover": "/assets/covers/Magnetic.jpeg",
-    "audio": "/assets/songs/Magnetic.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Magnetic.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Magnetic.mp3"
   },
   {
     "title": "Millionaire",
     "artist": "Yo Yo Honey Singh",
-    "cover": "/assets/covers/Millionaire.jpeg",
-    "audio": "/assets/songs/Millionaire.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Millionaire.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Millionaire.mp3"
   },
   {
     "title": "nadaaniyan",
     "artist": "Akshath",
-    "cover": "/assets/covers/nadaaniyan.jpeg",
-    "audio": "/assets/songs/nadaaniyan.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/nadaaniyan.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/nadaaniyan.mp3"
   },
   {
     "title": "One Dance",
     "artist": "Drake, Wizkid, Kyla",
-    "cover": "/assets/covers/One Dance.jpeg",
-    "audio": "/assets/songs/One Dance.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/One%20Dance.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/One%20Dance.mp3"
   },
   {
     "title": "One Love",
     "artist": "Shubh",
-    "cover": "/assets/covers/One Love.jpeg",
-    "audio": "/assets/songs/One Love.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/One%20Love.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/One%20Love.mp3"
   },
   {
     "title": "Paisaa",
     "artist": "Kushal Grumpy",
-    "cover": "/assets/covers/Paisaa.jpeg",
-    "audio": "/assets/songs/Paisaa.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Paisaa.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Paisaa.mp3"
   },
   {
     "title": "Ransom",
     "artist": "Lil Tecca",
-    "cover": "/assets/covers/Ransom.jpeg",
-    "audio": "/assets/songs/Ransom.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Ransom.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Ransom.mp3"
   },
   {
     "title": "Samjho Na",
     "artist": "Aditya Rikhari",
-    "cover": "/assets/covers/Samjho Na.jpeg",
-    "audio": "/assets/songs/Samjho Na.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Samjho%20Na.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Samjho%20Na.mp3"
   },
   {
     "title": "Shinunoga E-Wa",
     "artist": "Fujii Kaze",
-    "cover": "/assets/covers/Shinunoga E-Wa.jpeg",
-    "audio": "/assets/songs/Shinunoga E-Wa.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Shinunoga%20E-Wa.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Shinunoga%20E-Wa.mp3"
   },
   {
     "title": "Step Back!",
     "artist": "1nonly, SXMPRA",
-    "cover": "/assets/covers/Step Back!.jpeg",
-    "audio": "/assets/songs/Step Back!.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Step%20Back!.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Step%20Back!.mp3"
   },
   {
     "title": "Sunflower - Spider-Man: Into the Spider-Verse",
     "artist": "Post Malone, Swae Lee",
-    "cover": "/assets/covers/Sunflower - Spider-Man_ Into the Spider-Verse.jpeg",
-    "audio": "/assets/songs/Sunflower - Spider-Man_ Into the Spider-Verse.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Sunflower%20-%20Spider-Man_%20Into%20the%20Spider-Verse.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Sunflower%20-%20Spider-Man_%20Into%20the%20Spider-Verse.mp3"
   },
   {
     "title": "Thumkeshwari",
     "artist": "Sachin-Jigar, Rashmeet Kaur, Ash King, Divya Kumar, Amitabh Bhattacharya",
-    "cover": "/assets/covers/Thumkeshwari.jpeg",
-    "audio": "/assets/songs/Thumkeshwari.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Thumkeshwari.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Thumkeshwari.mp3"
   },
   {
     "title": "Tokyo Drift (Fast & Furious) - From \"The Fast And The Furious: Tokyo Drift\" Soundtrack",
     "artist": "Teriyaki Boyz",
-    "cover": "/assets/covers/Tokyo Drift (Fast & Furious) - From _The Fast And The Furious_ Tokyo Drift_ Soundtrack.jpeg",
-    "audio": "/assets/songs/Tokyo Drift (Fast & Furious) - From _The Fast And The Furious_ Tokyo Drift_ Soundtrack.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Tokyo%20Drift%20(Fast%20%26%20Furious)%20-%20From%20_The%20Fast%20And%20The%20Furious_%20Tokyo%20Drift_%20Soundtrack.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Tokyo%20Drift%20(Fast%20%26%20Furious)%20-%20From%20_The%20Fast%20And%20The%20Furious_%20Tokyo%20Drift_%20Soundtrack.mp3"
   },
   {
     "title": "Treasure",
     "artist": "Bruno Mars",
-    "cover": "/assets/covers/Treasure.jpeg",
-    "audio": "/assets/songs/Treasure.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Treasure.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Treasure.mp3"
   },
   {
     "title": "Vartmaan",
     "artist": "UNIYAL, Soumya Rawat",
-    "cover": "/assets/covers/Vartmaan.jpeg",
-    "audio": "/assets/songs/Vartmaan.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Vartmaan.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Vartmaan.mp3"
   },
   {
     "title": "Victory Anthem",
     "artist": "Khushi TDT, Lash curry, Audiocrackerr",
-    "cover": "/assets/covers/Victory Anthem.jpeg",
-    "audio": "/assets/songs/Victory Anthem.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Victory%20Anthem.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Victory%20Anthem.mp3"
   },
   {
     "title": "Why This Kolaveri Di? - The Soup of Love",
     "artist": "Anirudh Ravichander, Dhanush",
-    "cover": "/assets/covers/Why This Kolaveri Di_ - The Soup of Love.jpeg",
-    "audio": "/assets/songs/Why This Kolaveri Di_ - The Soup of Love.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Why%20This%20Kolaveri%20Di_%20-%20The%20Soup%20of%20Love.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Why%20This%20Kolaveri%20Di_%20-%20The%20Soup%20of%20Love.mp3"
   },
   {
     "title": "Work",
     "artist": "Rihanna, Drake",
-    "cover": "/assets/covers/Work.jpeg",
-    "audio": "/assets/songs/Work.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Work.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Work.mp3"
   },
   {
     "title": "Zaalima",
     "artist": "Arijit Singh, Harshdeep Kaur",
-    "cover": "/assets/covers/Zaalima.jpeg",
-    "audio": "/assets/songs/Zaalima.mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/Zaalima.jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/Zaalima.mp3"
   },
   {
     "title": ">one (greater than one)",
     "artist": "VALORANT, ericdoa",
-    "cover": "/assets/covers/_one (greater than one).jpeg",
-    "audio": "/assets/songs/_one (greater than one).mp3"
+    "cover": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/covers/_one%20(greater%20than%20one).jpeg",
+    "audio": "https://nhqmoekyvvakvhgdzbis.supabase.co/storage/v1/object/public/songs/_one%20(greater%20than%20one).mp3"
   }
 ];
