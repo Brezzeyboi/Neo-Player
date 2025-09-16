@@ -1,4 +1,5 @@
 // scripts/player.js
+export function initPlayer() {
 let current = 0;
 let isPlaying = false;
 let progress = 0;
@@ -262,3 +263,4 @@ loopBtn.addEventListener('click', () => {
   renderSong(current);
   setPlayState(false);
   renderPlaylist();
+}

@@ -10,3 +10,9 @@ node_modules/
 generateSongs.js
 package-lock.json
 package.json
+scripts/JS/token-check.js
+scripts/main.js
+assets/covers/
+*jpeg
+*jpg
+*png
