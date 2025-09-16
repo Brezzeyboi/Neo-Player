@@ -259,6 +259,6 @@ loopBtn.addEventListener('click', () => {
 });
 
 // Initial render
-renderSong(current);
-setPlayState(false);
-renderPlaylist();
+  renderSong(current);
+  setPlayState(false);
+  renderPlaylist();

@@ -222,12 +222,6 @@ const songs = [
     "audio": "/assets/songs/Treasure.mp3"
   },
   {
-    "title": "Tum Hi Ho Bandhu",
-    "artist": "Neeraj Shridhar, Kavita Seth, Pritam",
-    "cover": "/assets/covers/Tum Hi Ho Bandhu.jpeg",
-    "audio": "/assets/songs/Tum Hi Ho Bandhu.mp3"
-  },
-  {
     "title": "Vartmaan",
     "artist": "UNIYAL, Soumya Rawat",
     "cover": "/assets/covers/Vartmaan.jpeg",
